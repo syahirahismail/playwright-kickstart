@@ -214,3 +214,20 @@ playwright-kickstart/
 ```
 
 Practice site only: [saucedemo.com](https://www.saucedemo.com). Never point these tests at a real company system.
+
+## My Playwright Learning Journey
+
+**Maintained by:** Syahirah Ismail
+
+### Objectives
+- Learn Playwright automation testing using TypeScript.
+- Develop and execute automated test cases.
+- Improve software quality assurance skills.
+- Practice Git and GitHub version control.
+
+### Learning Progress
+- [x] Playwright installation and setup
+- [x] GitHub repository setup
+- [ ] Develop new automated test cases
+- [ ] Execute regression testing
+- [ ] Generate automation test reports
