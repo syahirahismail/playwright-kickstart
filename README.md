@@ -214,3 +214,15 @@ playwright-kickstart/
 ```
 
 Practice site only: [saucedemo.com](https://www.saucedemo.com). Never point these tests at a real company system.
+
+## My Playwright Learning Journey
+
+**Maintained by:** Syahirah Ismail
+
+### Class 1 - Automation Testing
+- Valid Login
+- Invalid Login
+- Add to Cart
+
+### Status
+Learning in progress.
